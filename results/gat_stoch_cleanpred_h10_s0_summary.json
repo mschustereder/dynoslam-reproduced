@@ -1,0 +1,17 @@
+{
+ "robot_rmse": 0.3914182216077884,
+ "landmark_rmse": 0.4631782782660838,
+ "ate": 0.18034805680129914,
+ "rpe_mean": 0.047802694531611435,
+ "rpe_std": 0.03281592281390352,
+ "sde": 0.03373042476862089,
+ "time_ms": 287.1387390270053,
+ "prediction_rmse": 1.1485149797750949,
+ "variant": "gat_stoch_cleanpred",
+ "dt": 0.1,
+ "horizon": 10,
+ "seed": 0,
+ "episodes": 500,
+ "windows": 23117,
+ "wall_s": 822.2
+}

@@ -1,0 +1,5 @@
+dynoslam/
+miniforge3/
+data_gen/
+.cache/
+__pycache__/

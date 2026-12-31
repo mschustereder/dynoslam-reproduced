@@ -1,0 +1,38 @@
+50/500 episodes, 79s
+100/500 episodes, 149s
+150/500 episodes, 233s
+200/500 episodes, 326s
+250/500 episodes, 424s
+300/500 episodes, 523s
+350/500 episodes, 619s
+400/500 episodes, 701s
+450/500 episodes, 823s
+500/500 episodes, 937s
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+Loading data...
+{
+ "robot_rmse": 0.3913244981016635,
+ "landmark_rmse": 0.46324972245891155,
+ "ate": 0.18032139169967482,
+ "rpe_mean": 0.04777933627819643,
+ "rpe_std": 0.03274429268794734,
+ "sde": 0.033730182355624805,
+ "time_ms": 328.16089410943164,
+ "prediction_rmse": 1.1588071355798157,
+ "variant": "gat_stoch",
+ "dt": 0.1,
+ "horizon": 10,
+ "seed": 0,
+ "episodes": 500,
+ "windows": 23117,
+ "wall_s": 937.2
+}
